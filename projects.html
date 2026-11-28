@@ -244,6 +244,119 @@
         </div>
     </section>
 
+    <!-- PROJECT-GALLERY:START -->
+    <section class="pg-section" aria-labelledby="pg-heading">
+        <style>
+            .pg-section { padding: 80px 20px; background: #f5f5f5; }
+            .pg-inner { max-width: 1200px; margin: 0 auto; }
+            .pg-section h2 { text-align: center; font-size: 2.4em; color: #1a1a1a; margin-bottom: 10px; font-weight: 800; }
+            .pg-section .pg-sub { text-align: center; color: #555; margin-bottom: 40px; font-size: 1.1em; }
+            .pg-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; }
+            .pg-item { display: block; aspect-ratio: 3 / 4; overflow: hidden; border-radius: 8px; background: #ddd; box-shadow: 0 2px 8px rgba(0,0,0,0.08); cursor: zoom-in; }
+            .pg-item img { width: 100%; height: 100%; object-fit: cover; transition: transform .35s ease; }
+            .pg-item:hover img, .pg-item:focus-visible img { transform: scale(1.05); }
+            .pg-lightbox { position: fixed; inset: 0; background: rgba(0,0,0,.92); display: none; align-items: center; justify-content: center; z-index: 10000; }
+            .pg-lightbox.open { display: flex; }
+            .pg-lightbox img { max-width: 92vw; max-height: 86vh; object-fit: contain; border-radius: 4px; }
+            .pg-lightbox button { position: absolute; background: rgba(255,255,255,.12); color: #fff; border: 0; width: 48px; height: 48px; border-radius: 50%; font-size: 26px; cursor: pointer; line-height: 48px; }
+            .pg-lightbox button:hover { background: #f4d03f; color: #1a1a1a; }
+            .pg-close { top: 20px; right: 20px; } .pg-prev { left: 16px; top: 50%; transform: translateY(-50%); } .pg-next { right: 16px; top: 50%; transform: translateY(-50%); }
+            .pg-caption { position: absolute; bottom: 18px; left: 0; right: 0; text-align: center; color: #ddd; font-size: .95em; padding: 0 70px; }
+            @media (max-width: 600px) { .pg-grid { grid-template-columns: repeat(2, 1fr); gap: 8px; } .pg-section h2 { font-size: 1.9em; } }
+        </style>
+        <div class="pg-inner">
+            <h2 id="pg-heading">Project Photo Gallery</h2>
+            <p class="pg-sub">Recent striping, stenciling and ADA work across Northwest Washington. Tap any photo to enlarge.</p>
+            <div class="pg-grid">
+                <a class="pg-item" href="projects/project-01.webp" data-alt="Reserved stall stencils and fresh stall lines outside a brick office building"><img src="projects/thumbs/project-01.webp" alt="Reserved stall stencils and fresh stall lines outside a brick office building" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-02.webp" data-alt="Night striping — fresh white stalls and yellow traffic markings"><img src="projects/thumbs/project-02.webp" alt="Night striping — fresh white stalls and yellow traffic markings" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-03.webp" data-alt="Swinomish Markets storefront parking — new stall lines and ADA stall"><img src="projects/thumbs/project-03.webp" alt="Swinomish Markets storefront parking — new stall lines and ADA stall" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-04.webp" data-alt="Swinomish Markets fuel lane directional arrows"><img src="projects/thumbs/project-04.webp" alt="Swinomish Markets fuel lane directional arrows" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-05.webp" data-alt="Striping machine at Swinomish Markets fuel island with new STOP stencil"><img src="projects/thumbs/project-05.webp" alt="Striping machine at Swinomish Markets fuel island with new STOP stencil" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-06.webp" data-alt="Swinomish Markets storefront — restriped stalls and ADA access aisle"><img src="projects/thumbs/project-06.webp" alt="Swinomish Markets storefront — restriped stalls and ADA access aisle" width="640" height="480" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-07.webp" data-alt="Swinomish Markets fuel island STOP bars and arrows"><img src="projects/thumbs/project-07.webp" alt="Swinomish Markets fuel island STOP bars and arrows" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-08.webp" data-alt="Swinomish Markets one-way directional arrows and lane lines"><img src="projects/thumbs/project-08.webp" alt="Swinomish Markets one-way directional arrows and lane lines" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-09.webp" data-alt="Swinomish Markets fuel lanes — arrows and STOP stencils"><img src="projects/thumbs/project-09.webp" alt="Swinomish Markets fuel lanes — arrows and STOP stencils" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-10.webp" data-alt="Swinomish Markets fuel islands — STOP stencils, lane lines and arrows"><img src="projects/thumbs/project-10.webp" alt="Swinomish Markets fuel islands — STOP stencils, lane lines and arrows" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-11.webp" data-alt="Swinomish Markets fuel islands — new STOP bars and lane lines"><img src="projects/thumbs/project-11.webp" alt="Swinomish Markets fuel islands — new STOP bars and lane lines" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-12.webp" data-alt="LineMark Striping trailer on site at Swinomish Markets"><img src="projects/thumbs/project-12.webp" alt="LineMark Striping trailer on site at Swinomish Markets" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-13.webp" data-alt="Swinomish Markets fuel canopy — lane lines and directional arrows at night"><img src="projects/thumbs/project-13.webp" alt="Swinomish Markets fuel canopy — lane lines and directional arrows at night" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-14.webp" data-alt="Swinomish Markets fuel canopy — STOP stencils along the pump lanes"><img src="projects/thumbs/project-14.webp" alt="Swinomish Markets fuel canopy — STOP stencils along the pump lanes" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-15.webp" data-alt="Fresh yellow curb paint and restriped stalls at Swinomish Markets"><img src="projects/thumbs/project-15.webp" alt="Fresh yellow curb paint and restriped stalls at Swinomish Markets" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-16.webp" data-alt="Swinomish Markets store — yellow no-parking curb lines"><img src="projects/thumbs/project-16.webp" alt="Swinomish Markets store — yellow no-parking curb lines" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-17.webp" data-alt="LineMark Striping crew vehicle and trailer at Swinomish Markets"><img src="projects/thumbs/project-17.webp" alt="LineMark Striping crew vehicle and trailer at Swinomish Markets" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-18.webp" data-alt="Yellow no-parking curb line and stencil"><img src="projects/thumbs/project-18.webp" alt="Yellow no-parking curb line and stencil" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-19.webp" data-alt="Swinomish Markets — yellow curb, new stall lines and ADA stall"><img src="projects/thumbs/project-19.webp" alt="Swinomish Markets — yellow curb, new stall lines and ADA stall" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-20.webp" data-alt="New ADA stall with blue accessibility symbol and access aisle"><img src="projects/thumbs/project-20.webp" alt="New ADA stall with blue accessibility symbol and access aisle" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-21.webp" data-alt="Apartment complex — numbered stall stencils on fresh sealcoat"><img src="projects/thumbs/project-21.webp" alt="Apartment complex — numbered stall stencils on fresh sealcoat" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-22.webp" data-alt="Apartment complex — VISITOR stall stencils"><img src="projects/thumbs/project-22.webp" alt="Apartment complex — VISITOR stall stencils" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-23.webp" data-alt="Red fire lane curb with NO PARKING FIRE LANE stencil and striped crosswalk"><img src="projects/thumbs/project-23.webp" alt="Red fire lane curb with NO PARKING FIRE LANE stencil and striped crosswalk" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-24.webp" data-alt="Apartment complex — numbered and visitor stalls restriped"><img src="projects/thumbs/project-24.webp" alt="Apartment complex — numbered and visitor stalls restriped" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-25.webp" data-alt="STAFF stall stencils and yellow lane line with striping machine on site"><img src="projects/thumbs/project-25.webp" alt="STAFF stall stencils and yellow lane line with striping machine on site" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-26.webp" data-alt="LineMark trailer beside new PATIENT PARKING stencils at a medical office"><img src="projects/thumbs/project-26.webp" alt="LineMark trailer beside new PATIENT PARKING stencils at a medical office" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-27.webp" data-alt="Medical office lot — ADA stall, access aisle and continental crosswalk"><img src="projects/thumbs/project-27.webp" alt="Medical office lot — ADA stall, access aisle and continental crosswalk" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-28.webp" data-alt="Continental crosswalk bars over the boat ramp at Dagmars Marina, Everett"><img src="projects/thumbs/project-28.webp" alt="Continental crosswalk bars over the boat ramp at Dagmars Marina, Everett" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-29.webp" data-alt="Continental crosswalk bars leading to the boat launch at Dagmars Marina, Everett"><img src="projects/thumbs/project-29.webp" alt="Continental crosswalk bars leading to the boat launch at Dagmars Marina, Everett" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-30.webp" data-alt="Retail lot restripe — new stall lines and ADA stall"><img src="projects/thumbs/project-30.webp" alt="Retail lot restripe — new stall lines and ADA stall" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-31.webp" data-alt="Fresh yellow curb paint along a commercial drive aisle"><img src="projects/thumbs/project-31.webp" alt="Fresh yellow curb paint along a commercial drive aisle" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-32.webp" data-alt="Commercial lot restripe with new directional arrows"><img src="projects/thumbs/project-32.webp" alt="Commercial lot restripe with new directional arrows" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-33.webp" data-alt="Freshly sealcoated and striped lot at a community building"><img src="projects/thumbs/project-33.webp" alt="Freshly sealcoated and striped lot at a community building" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-34.webp" data-alt="LineMark trailer on a freshly sealcoated and striped lot"><img src="projects/thumbs/project-34.webp" alt="LineMark trailer on a freshly sealcoated and striped lot" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-35.webp" data-alt="LineMark crew finishing a sealcoat and restripe"><img src="projects/thumbs/project-35.webp" alt="LineMark crew finishing a sealcoat and restripe" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-36.webp" data-alt="Office building lot — sealcoat and new stall lines"><img src="projects/thumbs/project-36.webp" alt="Office building lot — sealcoat and new stall lines" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-37.webp" data-alt="Office building lot — sealcoat, new stalls and ADA stall"><img src="projects/thumbs/project-37.webp" alt="Office building lot — sealcoat, new stalls and ADA stall" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-38.webp" data-alt="Burger King — fresh sealcoat and restripe"><img src="projects/thumbs/project-38.webp" alt="Burger King — fresh sealcoat and restripe" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-39.webp" data-alt="Rear lot restripe on fresh sealcoat"><img src="projects/thumbs/project-39.webp" alt="Rear lot restripe on fresh sealcoat" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-40.webp" data-alt="Burger King — full lot sealcoat and restripe"><img src="projects/thumbs/project-40.webp" alt="Burger King — full lot sealcoat and restripe" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-41.webp" data-alt="Burger King — ADA stalls and striped access aisle"><img src="projects/thumbs/project-41.webp" alt="Burger King — ADA stalls and striped access aisle" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-42.webp" data-alt="Directional arrows at a lot entrance on fresh sealcoat"><img src="projects/thumbs/project-42.webp" alt="Directional arrows at a lot entrance on fresh sealcoat" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-43.webp" data-alt="Burger King — full lot sealcoat and restripe"><img src="projects/thumbs/project-43.webp" alt="Burger King — full lot sealcoat and restripe" width="640" height="480" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-44.webp" data-alt="Commercial lot restripe with LineMark crew truck and trailer"><img src="projects/thumbs/project-44.webp" alt="Commercial lot restripe with LineMark crew truck and trailer" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-45.webp" data-alt="Food Pavilion shopping center — directional arrows on fresh sealcoat"><img src="projects/thumbs/project-45.webp" alt="Food Pavilion shopping center — directional arrows on fresh sealcoat" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-46.webp" data-alt="Food Pavilion shopping center — new stall lines and arrows"><img src="projects/thumbs/project-46.webp" alt="Food Pavilion shopping center — new stall lines and arrows" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-47.webp" data-alt="Burger King — sealcoat, ADA stalls and directional arrows"><img src="projects/thumbs/project-47.webp" alt="Burger King — sealcoat, ADA stalls and directional arrows" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-48.webp" data-alt="Burger King — fresh sealcoat and restripe with ADA stalls"><img src="projects/thumbs/project-48.webp" alt="Burger King — fresh sealcoat and restripe with ADA stalls" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-49.webp" data-alt="Coldwell Banker office — stall restripe"><img src="projects/thumbs/project-49.webp" alt="Coldwell Banker office — stall restripe" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-50.webp" data-alt="Office lot — RESERVED stencil and new stall lines"><img src="projects/thumbs/project-50.webp" alt="Office lot — RESERVED stencil and new stall lines" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-51.webp" data-alt="Red fire lane curb with NO PARKING FIRE LANE stencil"><img src="projects/thumbs/project-51.webp" alt="Red fire lane curb with NO PARKING FIRE LANE stencil" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-52.webp" data-alt="LineMark trailer beside freshly painted red fire lane curb"><img src="projects/thumbs/project-52.webp" alt="LineMark trailer beside freshly painted red fire lane curb" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-53.webp" data-alt="Guest parking stalls and yellow edge line at dusk"><img src="projects/thumbs/project-53.webp" alt="Guest parking stalls and yellow edge line at dusk" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-54.webp" data-alt="HOA street — yellow curbs and NO PARKING FIRE LANE stencils"><img src="projects/thumbs/project-54.webp" alt="HOA street — yellow curbs and NO PARKING FIRE LANE stencils" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-55.webp" data-alt="Apartment complex — basketball key and fire lane stencil"><img src="projects/thumbs/project-55.webp" alt="Apartment complex — basketball key and fire lane stencil" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-56.webp" data-alt="RESERVED stencils on blackout boxes along a row of stalls"><img src="projects/thumbs/project-56.webp" alt="RESERVED stencils on blackout boxes along a row of stalls" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-57.webp" data-alt="RESERVED stall stencils at a retail building"><img src="projects/thumbs/project-57.webp" alt="RESERVED stall stencils at a retail building" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-58.webp" data-alt="CUSTOMER PARKING ONLY stencils at an office building"><img src="projects/thumbs/project-58.webp" alt="CUSTOMER PARKING ONLY stencils at an office building" width="480" height="640" loading="lazy" decoding="async"></a>
+                <a class="pg-item" href="projects/project-59.webp" data-alt="Apartment complex — VISITORS stencils on fresh sealcoat"><img src="projects/thumbs/project-59.webp" alt="Apartment complex — VISITORS stencils on fresh sealcoat" width="480" height="640" loading="lazy" decoding="async"></a>
+            </div>
+        </div>
+        <div class="pg-lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+            <button class="pg-close" aria-label="Close">&times;</button>
+            <button class="pg-prev" aria-label="Previous photo">&#8249;</button>
+            <img alt="">
+            <button class="pg-next" aria-label="Next photo">&#8250;</button>
+            <div class="pg-caption"></div>
+        </div>
+        <script>
+        (function(){
+            var items=[].slice.call(document.querySelectorAll('.pg-item')), lb=document.querySelector('.pg-lightbox'),
+                img=lb.querySelector('img'), cap=lb.querySelector('.pg-caption'), i=0;
+            document.body.appendChild(lb);
+            function show(n){ i=(n+items.length)%items.length; img.src=items[i].getAttribute('href'); img.alt=items[i].dataset.alt; cap.textContent=items[i].dataset.alt; }
+            function close(){ lb.classList.remove('open'); document.body.style.overflow=''; }
+            items.forEach(function(a,n){ a.addEventListener('click',function(e){ e.preventDefault(); show(n); lb.classList.add('open'); document.body.style.overflow='hidden'; }); });
+            lb.querySelector('.pg-close').onclick=close;
+            lb.querySelector('.pg-prev').onclick=function(e){ e.stopPropagation(); show(i-1); };
+            lb.querySelector('.pg-next').onclick=function(e){ e.stopPropagation(); show(i+1); };
+            lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
+            document.addEventListener('keydown',function(e){ if(!lb.classList.contains('open')) return;
+                if(e.key==='Escape') close(); if(e.key==='ArrowLeft') show(i-1); if(e.key==='ArrowRight') show(i+1); });
+            var x0=null; lb.addEventListener('touchstart',function(e){ x0=e.touches[0].clientX; },{passive:true});
+            lb.addEventListener('touchend',function(e){ if(x0===null) return; var dx=e.changedTouches[0].clientX-x0; if(Math.abs(dx)>50) show(dx<0?i+1:i-1); x0=null; });
+        })();
+        </script>
+    </section>
+<!-- PROJECT-GALLERY:END -->
+
     <!-- ✅ FIXED: CTA section completely repaired.
          REMOVED: Four keyword-stuffed blocks ("LineMark Striping Projects Portfolio - Washington Parking Lots",
          "Case Studies: Successful Parking Lot Striping Projects in WA",
