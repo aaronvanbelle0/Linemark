@@ -524,6 +524,41 @@
             margin-top: 6px;
         }
 
+        /* ===== Our Customers carousel ===== */
+        .customers-section { background: var(--light); padding: 56px 0 60px; overflow: hidden; }
+        .customers-header { text-align: center; margin-bottom: 32px; padding: 0 20px; }
+        .customers-header .section-tag { justify-content: center; }
+        .customers-header h2 { font-family: var(--font-display); font-size: clamp(2rem, 4vw, 2.8rem); font-weight: 800; text-transform: uppercase; color: var(--black); line-height: 1.05; }
+        .customers-header h2 span { color: var(--gold-dark); }
+        .customers-marquee {
+            overflow: hidden;
+            -webkit-mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+                    mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+        }
+        .customers-track {
+            list-style: none; display: flex; gap: 24px; width: max-content;
+            animation: customers-scroll 45s linear infinite;
+        }
+        .customers-marquee:hover .customers-track { animation-play-state: paused; }
+        .customer-logo {
+            flex: 0 0 auto; width: 200px; height: 96px; display: flex; align-items: center; justify-content: center;
+            background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow-sm); padding: 14px 18px;
+        }
+        .customer-logo img { max-height: 60px; max-width: 160px; width: auto; height: auto; object-fit: contain; }
+        .customer-wordmark { font-family: var(--font-display); font-weight: 800; font-size: 1.35rem; letter-spacing: 0.02em; text-transform: uppercase; color: var(--dark3); text-align: center; line-height: 1.05; }
+        @keyframes customers-scroll { from { transform: translateX(0); } to { transform: translateX(calc(-50% - 12px)); } }
+        @media (max-width: 768px) {
+            .customers-section { padding: 40px 0 44px; }
+            .customer-logo { width: 150px; height: 76px; }
+            .customer-logo img { max-height: 46px; max-width: 120px; }
+            .customer-wordmark { font-size: 1.1rem; }
+            .customers-track { gap: 16px; animation-duration: 35s; }
+            @keyframes customers-scroll { from { transform: translateX(0); } to { transform: translateX(calc(-50% - 8px)); } }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .customers-track { animation: none; flex-wrap: wrap; justify-content: center; width: auto; padding: 0 20px; }
+            .customer-logo[aria-hidden="true"] { display: none; }
+        }
         .photo-strip {
             display: grid;
             grid-template-columns: repeat(4, 1fr);
@@ -1387,6 +1422,41 @@
         <div><img src="ADA-compliant-NWashington.avif" alt="ADA compliant parking lot striping Northwest Washington" loading="lazy" width="2000" height="1160"></div>
         <div><img src="basketball-court-photo.avif" alt="Basketball court line striping Washington" loading="lazy" width="1950" height="1271"></div>
     </div>
+
+    <section class="customers-section" aria-labelledby="customers-heading">
+        <div class="customers-header">
+            <div class="section-tag">Trusted Locally</div>
+            <h2 id="customers-heading">Our <span>Customers</span></h2>
+        </div>
+        <div class="customers-marquee">
+            <ul class="customers-track">
+                <li class="customer-logo"><span class="customer-wordmark">Swinomish Markets</span></li>
+                <li class="customer-logo"><span class="customer-wordmark">Chevron</span></li>
+                <li class="customer-logo"><img src="logos/starbucks.svg" alt="Starbucks logo" width="64" height="64" loading="lazy"></li>
+                <li class="customer-logo"><span class="customer-wordmark">Jack in the Box</span></li>
+                <li class="customer-logo"><span class="customer-wordmark">Nexus Office</span></li>
+                <li class="customer-logo"><span class="customer-wordmark">The Market</span></li>
+                <li class="customer-logo"><span class="customer-wordmark">Samcor Fuel</span></li>
+                <li class="customer-logo"><span class="customer-wordmark">Windermere Real Estate</span></li>
+                <li class="customer-logo"><img src="logos/burgerking.svg" alt="Burger King logo" width="64" height="64" loading="lazy"></li>
+                <li class="customer-logo"><span class="customer-wordmark">Ambrosia QSR</span></li>
+                <li class="customer-logo"><span class="customer-wordmark">Anytime Fitness</span></li>
+                <li class="customer-logo"><span class="customer-wordmark">U-Haul</span></li>
+                <li class="customer-logo" aria-hidden="true"><span class="customer-wordmark">Swinomish Markets</span></li>
+                <li class="customer-logo" aria-hidden="true"><span class="customer-wordmark">Chevron</span></li>
+                <li class="customer-logo" aria-hidden="true"><img src="logos/starbucks.svg" alt="Starbucks logo" width="64" height="64" loading="lazy"></li>
+                <li class="customer-logo" aria-hidden="true"><span class="customer-wordmark">Jack in the Box</span></li>
+                <li class="customer-logo" aria-hidden="true"><span class="customer-wordmark">Nexus Office</span></li>
+                <li class="customer-logo" aria-hidden="true"><span class="customer-wordmark">The Market</span></li>
+                <li class="customer-logo" aria-hidden="true"><span class="customer-wordmark">Samcor Fuel</span></li>
+                <li class="customer-logo" aria-hidden="true"><span class="customer-wordmark">Windermere Real Estate</span></li>
+                <li class="customer-logo" aria-hidden="true"><img src="logos/burgerking.svg" alt="Burger King logo" width="64" height="64" loading="lazy"></li>
+                <li class="customer-logo" aria-hidden="true"><span class="customer-wordmark">Ambrosia QSR</span></li>
+                <li class="customer-logo" aria-hidden="true"><span class="customer-wordmark">Anytime Fitness</span></li>
+                <li class="customer-logo" aria-hidden="true"><span class="customer-wordmark">U-Haul</span></li>
+            </ul>
+        </div>
+    </section>
 
     <section id="contact" class="top-inquiry-section">
         <div class="top-inquiry-inner">
