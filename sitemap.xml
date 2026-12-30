@@ -4,7 +4,7 @@
   <!-- HOMEPAGE -->
   <url>
     <loc>https://lmstriping.com/</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -54,7 +54,7 @@
   </url>
   <url>
     <loc>https://lmstriping.com/warehouse-factory-markings.html</loc>
-    <lastmod>2026-08-10</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -100,7 +100,7 @@
   </url>
   <url>
     <loc>https://lmstriping.com/bellingham-parking-lot-striping.html</loc>
-    <lastmod>2026-08-10</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -178,7 +178,7 @@
   </url>
   <url>
     <loc>https://lmstriping.com/seattle-parking-lot-striping.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -254,7 +254,7 @@
   </url>
   <url>
     <loc>https://lmstriping.com/projects.html</loc>
-    <lastmod>2026-08-10</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -297,13 +297,13 @@
   </url>
   <url>
     <loc>https://lmstriping.com/kent-parking-lot-striping.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://lmstriping.com/renton-parking-lot-striping.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -312,5 +312,11 @@
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lmstriping.com/seattle-warehouse-line-marking.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>
