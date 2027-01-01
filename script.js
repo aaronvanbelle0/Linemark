@@ -107,7 +107,7 @@ const observer = new IntersectionObserver((entries) => {
             entry.target.style.transform = 'translateY(0)';
         }
     });
-}, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+}, { threshold: 0, rootMargin: '0px 0px -50px 0px' }); // 0, not a ratio: very tall sections never reach 10% visible
 
 document.addEventListener('DOMContentLoaded', () => {
     document.querySelectorAll('section').forEach(section => {
